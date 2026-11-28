@@ -66,7 +66,6 @@
   .orn-strip.gold { background-image: var(--orn-gold); }
   .orn-strip.green { background-image: var(--orn-green); }
 
-  /* ===== ВЕРХ ===== */
   .topline { background: var(--night); color: #9fc0cc; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
   .topline .wrap { display: flex; justify-content: space-between; gap: 16px; padding: 8px 40px; flex-wrap: wrap; }
   .topline b { color: var(--cream); }
@@ -84,7 +83,6 @@
   nav a:hover::after { right: 0; }
   .head-cta { padding: 11px 22px; font-size: 12px; }
 
-  /* ===== HERO ===== */
   .hero {
     position: relative; color: var(--cream); min-height: 92vh;
     display: flex; align-items: center;
@@ -113,7 +111,6 @@
   }
   .sticker small { display: block; font-family: var(--body); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; margin-top: 4px; font-weight: 700; }
 
-  /* ===== TICKER ===== */
   .ticker { background: var(--green); color: #eaf4ec; overflow: hidden; padding: 14px 0; }
   .ticker-track { display: flex; white-space: nowrap; animation: tick 38s linear infinite; font-family: var(--disp); font-size: 15px; font-weight: 600; letter-spacing: .06em; }
   .ticker-track span { padding: 0 22px; }
@@ -126,7 +123,6 @@
   .sec-head p { color: var(--mut); max-width: 400px; font-size: 14px; }
   .dark .sec-head p { color: #9fc0cc; }
 
-  /* ===== НАПРАВЛЕНИЯ ===== */
   .dirs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
   .dir {
     position: relative; overflow: hidden; aspect-ratio: 4/4.6;
@@ -146,7 +142,6 @@
     clip-path: polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
   }
 
-  /* ===== ТУРЫ ===== */
   .tours { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; }
   .tour {
     background: var(--night-2); border: 1px solid rgba(246,243,236,.12);
@@ -168,7 +163,6 @@
   .tour-foot button { background: none; border: 2px solid var(--gold); color: var(--gold); border-radius: 999px; padding: 9px 18px; font-family: var(--body); font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; cursor: pointer; transition: all .25s; }
   .tour-foot button:hover { background: var(--gold); color: var(--night); }
 
-  /* ===== ШАГИ ===== */
   .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; counter-reset: s; }
   .step { background: var(--paper); border: 1px solid var(--line); padding: 28px 24px; position: relative; transition: transform .3s, box-shadow .3s; }
   .step:hover { transform: translateY(-5px); box-shadow: 0 22px 44px -22px rgba(20,38,46,.3); }
@@ -176,7 +170,6 @@
   .step h3 { font-size: 17px; margin-bottom: 8px; }
   .step p { font-size: 13px; color: var(--mut); }
 
-  /* ===== ШКОЛЫ / КОРПОРАТЫ ===== */
   .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
   .duo-card { position: relative; overflow: hidden; color: var(--cream); padding: 40px; min-height: 420px; display: flex; flex-direction: column; justify-content: flex-end; }
   .duo-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s cubic-bezier(.2,.7,.3,1); }
@@ -188,7 +181,6 @@
   .duo-in li { padding: 7px 0 7px 28px; position: relative; font-size: 14px; color: #cfe0e6; }
   .duo-in li::before { content: '✦'; position: absolute; left: 0; color: var(--gold); font-size: 12px; }
 
-  /* ===== О НАС ===== */
   .about-in { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
   .about-in p { color: var(--mut); margin: 18px 0; max-width: 480px; }
   .about-in p b { color: var(--ink); }
@@ -200,7 +192,6 @@
   .about-photo::before { content: ''; position: absolute; top: -14px; left: -14px; right: 14px; bottom: 14px; border: 2px solid var(--gold); z-index: 0; }
   .about-photo img { position: relative; z-index: 1; }
 
-  /* ===== CTA ===== */
   .cta {
     position: relative; color: var(--cream); padding: 100px 0;
     background: linear-gradient(rgba(12,36,48,.86), rgba(12,36,48,.9)), url('../../assets/demo/tours/cta-bg.webp') center/cover;
@@ -221,7 +212,6 @@
   .form-row input:focus, .form-row select:focus { border-color: var(--green); }
   .form .btn { width: 100%; }
 
-  /* ===== ФУТЕР ===== */
   footer { background: var(--night); color: #9fc0cc; padding: 64px 0 30px; }
   .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 44px; padding-bottom: 44px; border-bottom: 1px solid rgba(246,243,236,.14); }
   .foot-logo { display: flex; align-items: center; gap: 12px; color: var(--cream); }
@@ -347,7 +337,6 @@
   </div>
 </header>
 
-<!-- HERO -->
 <div class="hero">
   <div class="sticker rv" style="--dl:.5s">сезон 2026<small>набор открыт</small></div>
   <div class="wrap hero-in">
@@ -378,7 +367,6 @@
   </div>
 </div>
 
-<!-- НАПРАВЛЕНИЯ -->
 <section id="dirs">
   <div class="wrap">
     <div class="sec-head">
@@ -424,7 +412,6 @@
   </div>
 </section>
 
-<!-- ТУРЫ -->
 <section class="dark" id="tours">
   <div class="wrap">
     <div class="sec-head">
@@ -502,7 +489,6 @@
   </div>
 </section>
 
-<!-- ШАГИ -->
 <section>
   <div class="wrap">
     <div class="sec-head">
@@ -520,7 +506,6 @@
   </div>
 </section>
 
-<!-- ШКОЛЫ / КОРПОРАТЫ -->
 <section class="dark" id="school">
   <div class="wrap">
     <div class="sec-head">
@@ -560,7 +545,6 @@
   </div>
 </section>
 
-<!-- О НАС -->
 <section id="about">
   <div class="wrap about-in">
     <div>
@@ -586,7 +570,6 @@
   </div>
 </section>
 
-<!-- CTA -->
 <div class="cta" id="cta">
   <div class="wrap cta-in">
     <div>
