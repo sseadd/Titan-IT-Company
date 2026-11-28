@@ -121,6 +121,16 @@
             .card {
                 background: #181c24;
                 border: 1px solid rgba(255, 255, 255, 0.08);
+                border-radius: 1rem;
+            }
+            .zoom-btn {
+                -webkit-backdrop-filter: blur(8px);
+                backdrop-filter: blur(8px);
+            }
+            .fan {
+                box-shadow:
+                    0 20px 25px -5px rgba(0, 0, 0, 0.1),
+                    0 8px 10px -6px rgba(0, 0, 0, 0.1);
             }
             .card-hover {
                 transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
@@ -220,6 +230,10 @@
             }
 
             .burger-line {
+                width: 1.5rem;
+                height: 0.125rem;
+                background: #fff;
+                border-radius: 9999px;
                 transition: all 0.3s ease-in-out;
             }
             .burger-active .burger-line:nth-child(1) {
@@ -230,6 +244,19 @@
             }
             .burger-active .burger-line:nth-child(3) {
                 transform: translateY(-8px) rotate(-45deg);
+            }
+
+            .win-bar::before {
+                content: '';
+                flex: none;
+                width: 12px;
+                height: 12px;
+                margin-right: 40px;
+                border-radius: 50%;
+                background: rgba(255, 255, 255, 0.15);
+                box-shadow:
+                    20px 0 rgba(255, 255, 255, 0.15),
+                    40px 0 rgba(255, 255, 255, 0.15);
             }
 
             ::-webkit-scrollbar {
@@ -927,9 +954,9 @@
                             >Обсудить проект</a
                         >
                         <button id="burger-btn" aria-label="Меню" class="lg:hidden flex flex-col gap-1.5 p-2 z-50">
-                            <span class="burger-line w-6 h-0.5 bg-white rounded-full"></span>
-                            <span class="burger-line w-6 h-0.5 bg-white rounded-full"></span>
-                            <span class="burger-line w-6 h-0.5 bg-white rounded-full"></span>
+                            <span class="burger-line"></span>
+                            <span class="burger-line"></span>
+                            <span class="burger-line"></span>
                         </button>
                     </div>
                 </div>
@@ -1095,7 +1122,7 @@
                             <a
                                 id="fan-furniture"
                                 href="demo/#furniture"
-                                class="fan absolute block rounded-xl overflow-hidden border border-white/10 bg-[#181c24] shadow-xl"
+                                class="fan absolute block rounded-xl overflow-hidden border border-white/10 bg-[#181c24]"
                                 style="width: 250px; left: 0px; top: 34px"
                                 ><span
                                     style="
@@ -1123,7 +1150,7 @@
                             ><a
                                 id="fan-bistro"
                                 href="demo/#bistro"
-                                class="fan absolute block rounded-xl overflow-hidden border border-white/10 bg-[#181c24] shadow-xl"
+                                class="fan absolute block rounded-xl overflow-hidden border border-white/10 bg-[#181c24]"
                                 style="width: 250px; left: 205px; top: 0px"
                                 ><span
                                     style="
@@ -1152,7 +1179,7 @@
                             ><a
                                 id="fan-uk"
                                 href="demo/#uk"
-                                class="fan absolute block rounded-xl overflow-hidden border border-white/10 bg-[#181c24] shadow-xl"
+                                class="fan absolute block rounded-xl overflow-hidden border border-white/10 bg-[#181c24]"
                                 style="width: 250px; left: 25px; top: 176px"
                                 ><span
                                     style="
@@ -1180,7 +1207,7 @@
                             ><a
                                 id="fan-skate"
                                 href="demo/#skate"
-                                class="fan absolute block rounded-xl overflow-hidden border border-white/10 bg-[#181c24] shadow-xl"
+                                class="fan absolute block rounded-xl overflow-hidden border border-white/10 bg-[#181c24]"
                                 style="width: 250px; left: 220px; top: 160px"
                                 ><span
                                     style="
@@ -1209,7 +1236,7 @@
                             ><a
                                 id="fan-tours"
                                 href="demo/#tours"
-                                class="fan absolute block rounded-xl overflow-hidden border border-white/10 bg-[#181c24] shadow-xl"
+                                class="fan absolute block rounded-xl overflow-hidden border border-white/10 bg-[#181c24]"
                                 style="width: 250px; left: 105px; top: 306px"
                                 ><span
                                     style="
@@ -1271,7 +1298,7 @@
                 <div
                     class="mt-16 flex flex-col sm:flex-row sm:flex-wrap justify-center gap-4 reveal-up max-w-sm sm:max-w-none mx-auto"
                 >
-                    <div class="card flex items-center gap-3 px-6 py-4 rounded-2xl w-[88%] sm:w-auto mx-auto sm:mx-0">
+                    <div class="card flex items-center gap-3 px-6 py-4 w-[88%] sm:w-auto mx-auto sm:mx-0">
                         <div
                             class="w-10 h-10 rounded-xl bg-brand-blue/15 flex items-center justify-center flex-shrink-0"
                         >
@@ -1279,7 +1306,7 @@
                         </div>
                         <span class="text-slate-200 text-base font-semibold">Работаем по договору</span>
                     </div>
-                    <div class="card flex items-center gap-3 px-6 py-4 rounded-2xl w-[88%] sm:w-auto mx-auto sm:mx-0">
+                    <div class="card flex items-center gap-3 px-6 py-4 w-[88%] sm:w-auto mx-auto sm:mx-0">
                         <div
                             class="w-10 h-10 rounded-xl bg-brand-blue/15 flex items-center justify-center flex-shrink-0"
                         >
@@ -1287,7 +1314,7 @@
                         </div>
                         <span class="text-slate-200 text-base font-semibold">Отчёты каждый день</span>
                     </div>
-                    <div class="card flex items-center gap-3 px-6 py-4 rounded-2xl w-[88%] sm:w-auto mx-auto sm:mx-0">
+                    <div class="card flex items-center gap-3 px-6 py-4 w-[88%] sm:w-auto mx-auto sm:mx-0">
                         <div
                             class="w-10 h-10 rounded-xl bg-brand-blue/15 flex items-center justify-center flex-shrink-0"
                         >
@@ -1444,7 +1471,7 @@
                     <p class="text-slate-400 max-w-2xl mx-auto">Не просто пишем код. Решаем реальные бизнес-задачи.</p>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <div class="card card-hover p-8 rounded-2xl reveal-up">
+                    <div class="card card-hover p-8 reveal-up">
                         <div class="w-12 h-12 rounded-xl bg-brand-blue/10 flex items-center justify-center mb-6">
                             <i data-lucide="trending-down" class="w-6 h-6 text-brand-blue"></i>
                         </div>
@@ -1453,7 +1480,7 @@
                             Делаем продающие сайты, которые конвертируют посетителей в клиентов.
                         </p>
                     </div>
-                    <div class="card card-hover p-8 rounded-2xl reveal-up" style="transition-delay: 60ms">
+                    <div class="card card-hover p-8 reveal-up" style="transition-delay: 60ms">
                         <div class="w-12 h-12 rounded-xl bg-brand-blue/10 flex items-center justify-center mb-6">
                             <i data-lucide="clock" class="w-6 h-6 text-brand-blue"></i>
                         </div>
@@ -1462,7 +1489,7 @@
                             Автоматизируем процессы: боты, уведомления, учёт — всё работает без вас.
                         </p>
                     </div>
-                    <div class="card card-hover p-8 rounded-2xl reveal-up" style="transition-delay: 120ms">
+                    <div class="card card-hover p-8 reveal-up" style="transition-delay: 120ms">
                         <div class="w-12 h-12 rounded-xl bg-brand-blue/10 flex items-center justify-center mb-6">
                             <i data-lucide="users" class="w-6 h-6 text-brand-blue"></i>
                         </div>
@@ -1471,7 +1498,7 @@
                             Внедряем CRM: каждая заявка фиксируется и назначается ответственный.
                         </p>
                     </div>
-                    <div class="card card-hover p-8 rounded-2xl reveal-up" style="transition-delay: 180ms">
+                    <div class="card card-hover p-8 reveal-up" style="transition-delay: 180ms">
                         <div class="w-12 h-12 rounded-xl bg-brand-blue/10 flex items-center justify-center mb-6">
                             <i data-lucide="database" class="w-6 h-6 text-brand-blue"></i>
                         </div>
@@ -1493,7 +1520,7 @@
                     </p>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <div class="card card-hover p-8 rounded-2xl flex flex-col reveal-up">
+                    <div class="card card-hover p-8 flex flex-col reveal-up">
                         <i data-lucide="layout" class="w-8 h-8 mb-4 text-brand-blue"></i>
                         <h4 class="text-lg font-bold mb-2">Лендинги</h4>
                         <p class="text-slate-400 text-sm mb-6 flex-grow">
@@ -1501,7 +1528,7 @@
                         </p>
                         <div class="text-xl font-bold text-white">от 40 000 ₽</div>
                     </div>
-                    <div class="card card-hover p-8 rounded-2xl flex flex-col reveal-up" style="transition-delay: 60ms">
+                    <div class="card card-hover p-8 flex flex-col reveal-up" style="transition-delay: 60ms">
                         <i data-lucide="building-2" class="w-8 h-8 mb-4 text-brand-blue"></i>
                         <h4 class="text-lg font-bold mb-2">Корпоративные сайты</h4>
                         <p class="text-slate-400 text-sm mb-6 flex-grow">
@@ -1509,10 +1536,7 @@
                         </p>
                         <div class="text-xl font-bold text-white">от 90 000 ₽</div>
                     </div>
-                    <div
-                        class="card card-hover p-8 rounded-2xl flex flex-col reveal-up"
-                        style="transition-delay: 120ms"
-                    >
+                    <div class="card card-hover p-8 flex flex-col reveal-up" style="transition-delay: 120ms">
                         <i data-lucide="layers" class="w-8 h-8 mb-4 text-brand-blue"></i>
                         <h4 class="text-lg font-bold mb-2">Платформы с кабинетами</h4>
                         <p class="text-slate-400 text-sm mb-6 flex-grow">
@@ -1520,10 +1544,7 @@
                         </p>
                         <div class="text-xl font-bold text-white">от 150 000 ₽</div>
                     </div>
-                    <div
-                        class="card card-hover p-8 rounded-2xl flex flex-col reveal-up"
-                        style="transition-delay: 180ms"
-                    >
+                    <div class="card card-hover p-8 flex flex-col reveal-up" style="transition-delay: 180ms">
                         <i data-lucide="bar-chart-3" class="w-8 h-8 mb-4 text-brand-blue"></i>
                         <h4 class="text-lg font-bold mb-2">CRM-системы</h4>
                         <p class="text-slate-400 text-sm mb-6 flex-grow">
@@ -1531,10 +1552,7 @@
                         </p>
                         <div class="text-xl font-bold text-white">от 80 000 ₽</div>
                     </div>
-                    <div
-                        class="card card-hover p-8 rounded-2xl flex flex-col reveal-up"
-                        style="transition-delay: 240ms"
-                    >
+                    <div class="card card-hover p-8 flex flex-col reveal-up" style="transition-delay: 240ms">
                         <i data-lucide="message-square" class="w-8 h-8 mb-4 text-brand-blue"></i>
                         <h4 class="text-lg font-bold mb-2">Telegram- и Max-боты</h4>
                         <p class="text-slate-400 text-sm mb-6 flex-grow">
@@ -1542,10 +1560,7 @@
                         </p>
                         <div class="text-xl font-bold text-white">от 25 000 ₽</div>
                     </div>
-                    <div
-                        class="card card-hover p-8 rounded-2xl flex flex-col reveal-up"
-                        style="transition-delay: 300ms"
-                    >
+                    <div class="card card-hover p-8 flex flex-col reveal-up" style="transition-delay: 300ms">
                         <i data-lucide="settings" class="w-8 h-8 mb-4 text-brand-blue"></i>
                         <h4 class="text-lg font-bold mb-2">Поддержка</h4>
                         <p class="text-slate-400 text-sm mb-6 flex-grow">
@@ -1630,18 +1645,19 @@
                             data-gallery
                             data-caps='["Главная: четыре раздела и заявка в четыре шага", "Конструктор подбирает технику и скрывает неподходящие варианты"]'
                         >
-                            <div class="relative rounded-2xl overflow-hidden border border-white/10 bg-surface-raised">
+                            <div
+                                class="relative rounded-[1rem] overflow-hidden border border-white/10 bg-surface-raised"
+                            >
                                 <button
                                     type="button"
                                     data-zoom
-                                    class="absolute bottom-3 left-3 z-10 flex items-center gap-2 px-3 py-2 rounded-full bg-black/65 text-white text-xs font-semibold backdrop-blur"
+                                    class="absolute bottom-3 left-3 z-10 flex items-center gap-2 px-3 py-2 rounded-full bg-black/65 text-white text-xs font-semibold zoom-btn"
                                 >
                                     <i data-lucide="maximize-2" class="w-4 h-4"></i>Открыть
                                 </button>
-                                <div class="h-8 bg-black/20 flex items-center px-4 gap-2 border-b border-white/5">
-                                    <div class="w-3 h-3 rounded-full bg-white/15"></div>
-                                    <div class="w-3 h-3 rounded-full bg-white/15"></div>
-                                    <div class="w-3 h-3 rounded-full bg-white/15"></div>
+                                <div
+                                    class="win-bar h-8 bg-black/20 flex items-center px-4 gap-2 border-b border-white/5"
+                                >
                                     <div
                                         class="ml-4 px-3 py-1 bg-black/20 rounded text-xs text-slate-400 flex-1 text-center"
                                     >
@@ -1747,19 +1763,18 @@
                                 data-caps='["Главная: знакомство и две кнопки", "Каталог: карточки товаров и корзина с итогом", "Регистрация: три варианта и разбор каждого", "Команда: история руководителя центра «Балхай»"]'
                             >
                                 <div
-                                    class="relative rounded-2xl overflow-hidden border border-white/10 bg-surface-raised"
+                                    class="relative rounded-[1rem] overflow-hidden border border-white/10 bg-surface-raised"
                                 >
                                     <button
                                         type="button"
                                         data-zoom
-                                        class="absolute bottom-3 left-3 z-10 flex items-center gap-2 px-3 py-2 rounded-full bg-black/65 text-white text-xs font-semibold backdrop-blur"
+                                        class="absolute bottom-3 left-3 z-10 flex items-center gap-2 px-3 py-2 rounded-full bg-black/65 text-white text-xs font-semibold zoom-btn"
                                     >
                                         <i data-lucide="maximize-2" class="w-4 h-4"></i>Открыть
                                     </button>
-                                    <div class="h-8 bg-black/20 flex items-center px-4 gap-2 border-b border-white/5">
-                                        <div class="w-3 h-3 rounded-full bg-white/15"></div>
-                                        <div class="w-3 h-3 rounded-full bg-white/15"></div>
-                                        <div class="w-3 h-3 rounded-full bg-white/15"></div>
+                                    <div
+                                        class="win-bar h-8 bg-black/20 flex items-center px-4 gap-2 border-b border-white/5"
+                                    >
                                         <div
                                             class="ml-4 px-3 py-1 bg-black/20 rounded text-xs text-slate-400 flex-1 text-center"
                                         >
@@ -1951,7 +1966,7 @@
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-4xl mx-auto">
                     <div class="flex flex-col items-center text-center reveal-up">
                         <div
-                            class="w-20 h-20 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-brand-blue to-brand-bluedeep flex items-center justify-center"
+                            class="w-20 h-20 mx-auto mb-4 rounded-[1rem] bg-gradient-to-br from-brand-blue to-brand-bluedeep flex items-center justify-center"
                         >
                             <i data-lucide="briefcase" class="w-9 h-9 text-white"></i>
                         </div>
@@ -1971,7 +1986,7 @@
                     </div>
                     <div class="flex flex-col items-center text-center reveal-up" style="transition-delay: 60ms">
                         <div
-                            class="w-20 h-20 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-brand-blue to-brand-bluedeep flex items-center justify-center"
+                            class="w-20 h-20 mx-auto mb-4 rounded-[1rem] bg-gradient-to-br from-brand-blue to-brand-bluedeep flex items-center justify-center"
                         >
                             <i data-lucide="pen-tool" class="w-9 h-9 text-white"></i>
                         </div>
@@ -1991,7 +2006,7 @@
                     </div>
                     <div class="flex flex-col items-center text-center reveal-up" style="transition-delay: 120ms">
                         <div
-                            class="w-20 h-20 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-brand-blue to-brand-bluedeep flex items-center justify-center"
+                            class="w-20 h-20 mx-auto mb-4 rounded-[1rem] bg-gradient-to-br from-brand-blue to-brand-bluedeep flex items-center justify-center"
                         >
                             <i data-lucide="code" class="w-9 h-9 text-white"></i>
                         </div>
@@ -2216,7 +2231,7 @@
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                 <div class="card rounded-3xl p-8 md:p-12 border border-brand-blue/20 reveal-up">
                     <div
-                        class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-brand-blue to-brand-bluedeep flex items-center justify-center"
+                        class="w-16 h-16 mx-auto mb-6 rounded-[1rem] bg-gradient-to-br from-brand-blue to-brand-bluedeep flex items-center justify-center"
                     >
                         <i data-lucide="message-square" class="w-8 h-8 text-white"></i>
                     </div>
@@ -2452,7 +2467,7 @@
                 el.rel = 'noopener';
                 el.draggable = false;
                 el.className =
-                    'select-none card card-hover rounded-2xl p-7 flex flex-col gap-3 flex-shrink-0 w-[300px] sm:w-[340px]';
+                    'select-none card card-hover p-7 flex flex-col gap-3 flex-shrink-0 w-[300px] sm:w-[340px]';
                 el.style.scrollSnapAlign = 'start';
                 const s = document.createElement('span');
                 s.className = 'text-xs text-slate-600';
