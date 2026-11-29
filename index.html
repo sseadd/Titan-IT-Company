@@ -93,8 +93,6 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/unbounded@5.0.8/700.css" />
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.8/800.css" />
 
-        <script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
-
         <style>
             * {
                 -webkit-tap-highlight-color: transparent;
@@ -117,6 +115,13 @@
                 -webkit-background-clip: text;
                 -webkit-text-fill-color: transparent;
                 background-clip: text;
+            }
+            .ico {
+                fill: none;
+                stroke: currentColor;
+                stroke-width: 2;
+                stroke-linecap: round;
+                stroke-linejoin: round;
             }
             .card {
                 background: #181c24;
@@ -883,6 +888,177 @@
         <link rel="stylesheet" href="assets/tailwind.min.css?v=1" />
     </head>
     <body class="antialiased relative">
+        <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+            <symbol id="i-arrow-right" viewBox="0 0 24 24">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+            </symbol>
+            <symbol id="i-award" viewBox="0 0 24 24">
+                <path
+                    d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"
+                />
+                <circle cx="12" cy="8" r="6" />
+            </symbol>
+            <symbol id="i-bar-chart-3" viewBox="0 0 24 24">
+                <path d="M3 3v18h18" />
+                <path d="M18 17V9" />
+                <path d="M13 17V5" />
+                <path d="M8 17v-3" />
+            </symbol>
+            <symbol id="i-briefcase" viewBox="0 0 24 24">
+                <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                <rect width="20" height="14" x="2" y="6" rx="2" />
+            </symbol>
+            <symbol id="i-building-2" viewBox="0 0 24 24">
+                <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" />
+                <path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" />
+                <path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" />
+                <path d="M10 6h4" />
+                <path d="M10 10h4" />
+                <path d="M10 14h4" />
+                <path d="M10 18h4" />
+            </symbol>
+            <symbol id="i-check-circle" viewBox="0 0 24 24">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <path d="m9 11 3 3L22 4" />
+            </symbol>
+            <symbol id="i-check-circle-2" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <path d="m9 12 2 2 4-4" />
+            </symbol>
+            <symbol id="i-clock" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+            </symbol>
+            <symbol id="i-code" viewBox="0 0 24 24">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+            </symbol>
+            <symbol id="i-database" viewBox="0 0 24 24">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+                <path d="M3 12A9 3 0 0 0 21 12" />
+            </symbol>
+            <symbol id="i-external-link" viewBox="0 0 24 24">
+                <path d="M15 3h6v6" />
+                <path d="M10 14 21 3" />
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            </symbol>
+            <symbol id="i-eye" viewBox="0 0 24 24">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                <circle cx="12" cy="12" r="3" />
+            </symbol>
+            <symbol id="i-file-check" viewBox="0 0 24 24">
+                <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+                <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+                <path d="m9 15 2 2 4-4" />
+            </symbol>
+            <symbol id="i-file-text" viewBox="0 0 24 24">
+                <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+                <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+                <path d="M10 9H8" />
+                <path d="M16 13H8" />
+                <path d="M16 17H8" />
+            </symbol>
+            <symbol id="i-handshake" viewBox="0 0 24 24">
+                <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+                <path
+                    d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"
+                />
+                <path d="m21 3 1 11h-2" />
+                <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+                <path d="M3 4h8" />
+            </symbol>
+            <symbol id="i-languages" viewBox="0 0 24 24">
+                <path d="m5 8 6 6" />
+                <path d="m4 14 6-6 2-3" />
+                <path d="M2 5h12" />
+                <path d="M7 2h1" />
+                <path d="m22 22-5-10-5 10" />
+                <path d="M14 18h6" />
+            </symbol>
+            <symbol id="i-layers" viewBox="0 0 24 24">
+                <path
+                    d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"
+                />
+                <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" />
+                <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" />
+            </symbol>
+            <symbol id="i-layout" viewBox="0 0 24 24">
+                <rect width="18" height="18" x="3" y="3" rx="2" />
+                <path d="M3 9h18" />
+                <path d="M9 21V9" />
+            </symbol>
+            <symbol id="i-life-buoy" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <path d="m4.93 4.93 4.24 4.24" />
+                <path d="m14.83 9.17 4.24-4.24" />
+                <path d="m14.83 14.83 4.24 4.24" />
+                <path d="m9.17 14.83-4.24 4.24" />
+                <circle cx="12" cy="12" r="4" />
+            </symbol>
+            <symbol id="i-lightbulb" viewBox="0 0 24 24">
+                <path
+                    d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"
+                />
+                <path d="M9 18h6" />
+                <path d="M10 22h4" />
+            </symbol>
+            <symbol id="i-maximize-2" viewBox="0 0 24 24">
+                <polyline points="15 3 21 3 21 9" />
+                <polyline points="9 21 3 21 3 15" />
+                <line x1="21" x2="14" y1="3" y2="10" />
+                <line x1="3" x2="10" y1="21" y2="14" />
+            </symbol>
+            <symbol id="i-message-square" viewBox="0 0 24 24">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </symbol>
+            <symbol id="i-pen-tool" viewBox="0 0 24 24">
+                <path
+                    d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"
+                />
+                <path
+                    d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"
+                />
+                <path d="m2.3 2.3 7.286 7.286" />
+                <circle cx="11" cy="11" r="2" />
+            </symbol>
+            <symbol id="i-phone" viewBox="0 0 24 24">
+                <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                />
+            </symbol>
+            <symbol id="i-quote" viewBox="0 0 24 24">
+                <path
+                    d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"
+                />
+                <path
+                    d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"
+                />
+            </symbol>
+            <symbol id="i-settings" viewBox="0 0 24 24">
+                <path
+                    d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"
+                />
+                <circle cx="12" cy="12" r="3" />
+            </symbol>
+            <symbol id="i-shield-check" viewBox="0 0 24 24">
+                <path
+                    d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+                />
+                <path d="m9 12 2 2 4-4" />
+            </symbol>
+            <symbol id="i-trending-down" viewBox="0 0 24 24">
+                <polyline points="22 17 13.5 8.5 8.5 13.5 2 7" />
+                <polyline points="16 17 22 17 22 11" />
+            </symbol>
+            <symbol id="i-users" viewBox="0 0 24 24">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </symbol>
+        </svg>
         <div id="ld" role="status" aria-live="polite">
             <span class="ld-sr">Загрузка</span>
             <div class="ld-b"><span class="logo-i"></span><span>Titan</span></div>
@@ -1302,7 +1478,9 @@
                         <div
                             class="w-10 h-10 rounded-xl bg-brand-blue/15 flex items-center justify-center flex-shrink-0"
                         >
-                            <i data-lucide="file-check" class="w-5 h-5 text-brand-blue"></i>
+                            <svg class="ico w-5 h-5 text-brand-blue" width="24" height="24" aria-hidden="true">
+                                <use href="#i-file-check"></use>
+                            </svg>
                         </div>
                         <span class="text-slate-200 text-base font-semibold">Работаем по договору</span>
                     </div>
@@ -1310,7 +1488,9 @@
                         <div
                             class="w-10 h-10 rounded-xl bg-brand-blue/15 flex items-center justify-center flex-shrink-0"
                         >
-                            <i data-lucide="file-text" class="w-5 h-5 text-brand-blue"></i>
+                            <svg class="ico w-5 h-5 text-brand-blue" width="24" height="24" aria-hidden="true">
+                                <use href="#i-file-text"></use>
+                            </svg>
                         </div>
                         <span class="text-slate-200 text-base font-semibold">Отчёты каждый день</span>
                     </div>
@@ -1318,7 +1498,9 @@
                         <div
                             class="w-10 h-10 rounded-xl bg-brand-blue/15 flex items-center justify-center flex-shrink-0"
                         >
-                            <i data-lucide="life-buoy" class="w-5 h-5 text-brand-blue"></i>
+                            <svg class="ico w-5 h-5 text-brand-blue" width="24" height="24" aria-hidden="true">
+                                <use href="#i-life-buoy"></use>
+                            </svg>
                         </div>
                         <span class="text-slate-200 text-base font-semibold">Поддержка после запуска</span>
                     </div>
@@ -1473,7 +1655,9 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                     <div class="card card-hover p-8 reveal-up">
                         <div class="w-12 h-12 rounded-xl bg-brand-blue/10 flex items-center justify-center mb-6">
-                            <i data-lucide="trending-down" class="w-6 h-6 text-brand-blue"></i>
+                            <svg class="ico w-6 h-6 text-brand-blue" width="24" height="24" aria-hidden="true">
+                                <use href="#i-trending-down"></use>
+                            </svg>
                         </div>
                         <h3 class="text-xl font-bold mb-3">Мало заявок с сайта?</h3>
                         <p class="text-slate-400 text-sm leading-relaxed">
@@ -1482,7 +1666,9 @@
                     </div>
                     <div class="card card-hover p-8 reveal-up" style="transition-delay: 60ms">
                         <div class="w-12 h-12 rounded-xl bg-brand-blue/10 flex items-center justify-center mb-6">
-                            <i data-lucide="clock" class="w-6 h-6 text-brand-blue"></i>
+                            <svg class="ico w-6 h-6 text-brand-blue" width="24" height="24" aria-hidden="true">
+                                <use href="#i-clock"></use>
+                            </svg>
                         </div>
                         <h3 class="text-xl font-bold mb-3">Рутина съедает время?</h3>
                         <p class="text-slate-400 text-sm leading-relaxed">
@@ -1491,7 +1677,9 @@
                     </div>
                     <div class="card card-hover p-8 reveal-up" style="transition-delay: 120ms">
                         <div class="w-12 h-12 rounded-xl bg-brand-blue/10 flex items-center justify-center mb-6">
-                            <i data-lucide="users" class="w-6 h-6 text-brand-blue"></i>
+                            <svg class="ico w-6 h-6 text-brand-blue" width="24" height="24" aria-hidden="true">
+                                <use href="#i-users"></use>
+                            </svg>
                         </div>
                         <h3 class="text-xl font-bold mb-3">Менеджеры теряют заявки?</h3>
                         <p class="text-slate-400 text-sm leading-relaxed">
@@ -1500,7 +1688,9 @@
                     </div>
                     <div class="card card-hover p-8 reveal-up" style="transition-delay: 180ms">
                         <div class="w-12 h-12 rounded-xl bg-brand-blue/10 flex items-center justify-center mb-6">
-                            <i data-lucide="database" class="w-6 h-6 text-brand-blue"></i>
+                            <svg class="ico w-6 h-6 text-brand-blue" width="24" height="24" aria-hidden="true">
+                                <use href="#i-database"></use>
+                            </svg>
                         </div>
                         <h3 class="text-xl font-bold mb-3">Данные в разных таблицах?</h3>
                         <p class="text-slate-400 text-sm leading-relaxed">
@@ -1521,7 +1711,9 @@
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                     <div class="card card-hover p-8 flex flex-col reveal-up">
-                        <i data-lucide="layout" class="w-8 h-8 mb-4 text-brand-blue"></i>
+                        <svg class="ico w-8 h-8 mb-4 text-brand-blue" width="24" height="24" aria-hidden="true">
+                            <use href="#i-layout"></use>
+                        </svg>
                         <h4 class="text-lg font-bold mb-2">Лендинги</h4>
                         <p class="text-slate-400 text-sm mb-6 flex-grow">
                             Одностраничные продающие сайты под конкретную задачу.
@@ -1529,7 +1721,9 @@
                         <div class="text-xl font-bold text-white">от 40 000 ₽</div>
                     </div>
                     <div class="card card-hover p-8 flex flex-col reveal-up" style="transition-delay: 60ms">
-                        <i data-lucide="building-2" class="w-8 h-8 mb-4 text-brand-blue"></i>
+                        <svg class="ico w-8 h-8 mb-4 text-brand-blue" width="24" height="24" aria-hidden="true">
+                            <use href="#i-building-2"></use>
+                        </svg>
                         <h4 class="text-lg font-bold mb-2">Корпоративные сайты</h4>
                         <p class="text-slate-400 text-sm mb-6 flex-grow">
                             Многостраничные сайты компаний с разделами и каталогом.
@@ -1537,7 +1731,9 @@
                         <div class="text-xl font-bold text-white">от 90 000 ₽</div>
                     </div>
                     <div class="card card-hover p-8 flex flex-col reveal-up" style="transition-delay: 120ms">
-                        <i data-lucide="layers" class="w-8 h-8 mb-4 text-brand-blue"></i>
+                        <svg class="ico w-8 h-8 mb-4 text-brand-blue" width="24" height="24" aria-hidden="true">
+                            <use href="#i-layers"></use>
+                        </svg>
                         <h4 class="text-lg font-bold mb-2">Платформы с кабинетами</h4>
                         <p class="text-slate-400 text-sm mb-6 flex-grow">
                             Веб-приложения: личные кабинеты, карты, заявки, оплата. Под ключ.
@@ -1545,7 +1741,9 @@
                         <div class="text-xl font-bold text-white">от 150 000 ₽</div>
                     </div>
                     <div class="card card-hover p-8 flex flex-col reveal-up" style="transition-delay: 180ms">
-                        <i data-lucide="bar-chart-3" class="w-8 h-8 mb-4 text-brand-blue"></i>
+                        <svg class="ico w-8 h-8 mb-4 text-brand-blue" width="24" height="24" aria-hidden="true">
+                            <use href="#i-bar-chart-3"></use>
+                        </svg>
                         <h4 class="text-lg font-bold mb-2">CRM-системы</h4>
                         <p class="text-slate-400 text-sm mb-6 flex-grow">
                             Настройка и интеграция CRM под ваши процессы продаж.
@@ -1553,7 +1751,9 @@
                         <div class="text-xl font-bold text-white">от 80 000 ₽</div>
                     </div>
                     <div class="card card-hover p-8 flex flex-col reveal-up" style="transition-delay: 240ms">
-                        <i data-lucide="message-square" class="w-8 h-8 mb-4 text-brand-blue"></i>
+                        <svg class="ico w-8 h-8 mb-4 text-brand-blue" width="24" height="24" aria-hidden="true">
+                            <use href="#i-message-square"></use>
+                        </svg>
                         <h4 class="text-lg font-bold mb-2">Telegram- и Max-боты</h4>
                         <p class="text-slate-400 text-sm mb-6 flex-grow">
                             Автоматизация заявок, записи и общения с клиентами.
@@ -1561,7 +1761,9 @@
                         <div class="text-xl font-bold text-white">от 25 000 ₽</div>
                     </div>
                     <div class="card card-hover p-8 flex flex-col reveal-up" style="transition-delay: 300ms">
-                        <i data-lucide="settings" class="w-8 h-8 mb-4 text-brand-blue"></i>
+                        <svg class="ico w-8 h-8 mb-4 text-brand-blue" width="24" height="24" aria-hidden="true">
+                            <use href="#i-settings"></use>
+                        </svg>
                         <h4 class="text-lg font-bold mb-2">Поддержка</h4>
                         <p class="text-slate-400 text-sm mb-6 flex-grow">
                             Доработки, мониторинг и техподдержка после запуска.
@@ -1585,13 +1787,18 @@
                         <div
                             class="case-badge inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-normal sm:tracking-wider w-fit"
                         >
-                            <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+                            <svg class="ico w-3.5 h-3.5" width="24" height="24" aria-hidden="true">
+                                <use href="#i-check-circle-2"></use>
+                            </svg>
                             <span>Разработка завершена<span class="hidden sm:inline"> · готовится запуск</span></span>
                         </div>
                         <div
                             class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-slate-300 text-[11px] sm:text-xs font-bold uppercase tracking-normal sm:tracking-wider w-fit sm:ml-auto"
                         >
-                            <i data-lucide="award" class="w-3.5 h-3.5"></i> Участник грантовой программы РБ
+                            <svg class="ico w-3.5 h-3.5" width="24" height="24" aria-hidden="true">
+                                <use href="#i-award"></use>
+                            </svg>
+                            Участник грантовой программы РБ
                         </div>
                     </div>
 
@@ -1605,21 +1812,42 @@
                             </p>
                             <ul class="space-y-3 mb-8">
                                 <li class="flex items-start gap-3 text-slate-300 text-sm">
-                                    <i data-lucide="check-circle" class="w-5 h-5 case-ico flex-shrink-0 mt-0.5"></i>
+                                    <svg
+                                        class="ico w-5 h-5 case-ico flex-shrink-0 mt-0.5"
+                                        width="24"
+                                        height="24"
+                                        aria-hidden="true"
+                                    >
+                                        <use href="#i-check-circle"></use>
+                                    </svg>
                                     <span
                                         >Пошаговый конструктор заказа техники: проверяет совместимость параметров на
                                         лету и скрывает неподходящие варианты</span
                                     >
                                 </li>
                                 <li class="flex items-start gap-3 text-slate-300 text-sm">
-                                    <i data-lucide="check-circle" class="w-5 h-5 case-ico flex-shrink-0 mt-0.5"></i>
+                                    <svg
+                                        class="ico w-5 h-5 case-ico flex-shrink-0 mt-0.5"
+                                        width="24"
+                                        height="24"
+                                        aria-hidden="true"
+                                    >
+                                        <use href="#i-check-circle"></use>
+                                    </svg>
                                     <span
                                         >Автоподбор ближайшего исполнителя по геолокации: заявка сразу привязывается к
                                         тому, кто рядом, и исполнителя можно сменить вручную</span
                                     >
                                 </li>
                                 <li class="flex items-start gap-3 text-slate-300 text-sm">
-                                    <i data-lucide="check-circle" class="w-5 h-5 case-ico flex-shrink-0 mt-0.5"></i>
+                                    <svg
+                                        class="ico w-5 h-5 case-ico flex-shrink-0 mt-0.5"
+                                        width="24"
+                                        height="24"
+                                        aria-hidden="true"
+                                    >
+                                        <use href="#i-check-circle"></use>
+                                    </svg>
                                     <span
                                         >Модуль стройматериалов: администратор сам наполняет каталог в админ-панели,
                                         добавляет фото и любые поля в карточку товара; остатки и сумма заказа
@@ -1633,10 +1861,14 @@
                                 class="inline-flex items-center gap-2 text-brand-blue font-semibold hover:text-blue-300 transition-colors group"
                             >
                                 Посмотреть сайт
-                                <i
-                                    data-lucide="external-link"
-                                    class="w-4 h-4 group-hover:translate-x-1 transition-transform"
-                                ></i>
+                                <svg
+                                    class="ico w-4 h-4 group-hover:translate-x-1 transition-transform"
+                                    width="24"
+                                    height="24"
+                                    aria-hidden="true"
+                                >
+                                    <use href="#i-external-link"></use>
+                                </svg>
                             </a>
                         </div>
 
@@ -1653,7 +1885,9 @@
                                     data-zoom
                                     class="absolute bottom-3 left-3 z-10 flex items-center gap-2 px-3 py-2 rounded-full bg-black/65 text-white text-xs font-semibold zoom-btn"
                                 >
-                                    <i data-lucide="maximize-2" class="w-4 h-4"></i>Открыть
+                                    <svg class="ico w-4 h-4" width="24" height="24" aria-hidden="true">
+                                        <use href="#i-maximize-2"></use></svg
+                                    >Открыть
                                 </button>
                                 <div
                                     class="win-bar h-8 bg-black/20 flex items-center px-4 gap-2 border-b border-white/5"
@@ -1701,13 +1935,18 @@
                         <div
                             class="case-badge inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-[11px] sm:text-xs font-bold uppercase tracking-normal sm:tracking-wider w-fit"
                         >
-                            <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+                            <svg class="ico w-3.5 h-3.5" width="24" height="24" aria-hidden="true">
+                                <use href="#i-check-circle-2"></use>
+                            </svg>
                             <span>Сайт запущен<span class="hidden sm:inline"> · наполняется контентом</span></span>
                         </div>
                         <div
                             class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-slate-300 text-[11px] sm:text-xs font-bold uppercase tracking-normal sm:tracking-wider w-fit"
                         >
-                            <i data-lucide="languages" class="w-3.5 h-3.5"></i> Два языка · RU/EN
+                            <svg class="ico w-3.5 h-3.5" width="24" height="24" aria-hidden="true">
+                                <use href="#i-languages"></use>
+                            </svg>
+                            Два языка · RU/EN
                         </div>
                     </div>
 
@@ -1723,21 +1962,42 @@
                             </p>
                             <ul class="space-y-3 mb-8">
                                 <li class="flex items-start gap-3 text-slate-300 text-sm md:text-[15px]">
-                                    <i data-lucide="check-circle" class="w-5 h-5 case-ico flex-shrink-0 mt-0.5"></i>
+                                    <svg
+                                        class="ico w-5 h-5 case-ico flex-shrink-0 mt-0.5"
+                                        width="24"
+                                        height="24"
+                                        aria-hidden="true"
+                                    >
+                                        <use href="#i-check-circle"></use>
+                                    </svg>
                                     <span
                                         >Каталог из 60 товаров в пяти категориях с фильтрами. Посетитель видит цены «до
                                         и после регистрации», собирает корзину и переходит к контактам Анны</span
                                     >
                                 </li>
                                 <li class="flex items-start gap-3 text-slate-300 text-sm md:text-[15px]">
-                                    <i data-lucide="check-circle" class="w-5 h-5 case-ico flex-shrink-0 mt-0.5"></i>
+                                    <svg
+                                        class="ico w-5 h-5 case-ico flex-shrink-0 mt-0.5"
+                                        width="24"
+                                        height="24"
+                                        aria-hidden="true"
+                                    >
+                                        <use href="#i-check-circle"></use>
+                                    </svg>
                                     <span
                                         >Страница регистрации: три варианта, каждый разобран на настоящем экране Atomy,
                                         плюс 32 ответа на частые вопросы с подбором по темам</span
                                     >
                                 </li>
                                 <li class="flex items-start gap-3 text-slate-300 text-sm md:text-[15px]">
-                                    <i data-lucide="check-circle" class="w-5 h-5 case-ico flex-shrink-0 mt-0.5"></i>
+                                    <svg
+                                        class="ico w-5 h-5 case-ico flex-shrink-0 mt-0.5"
+                                        width="24"
+                                        height="24"
+                                        aria-hidden="true"
+                                    >
+                                        <use href="#i-check-circle"></use>
+                                    </svg>
                                     <span
                                         >Раздел мероприятий: страница готова, лента последних событий в разработке</span
                                     >
@@ -1749,10 +2009,14 @@
                                 class="inline-flex items-center gap-2 text-brand-blue font-semibold hover:text-blue-300 transition-colors group lg:mt-auto lg:self-start"
                             >
                                 Посмотреть сайт
-                                <i
-                                    data-lucide="external-link"
-                                    class="w-4 h-4 group-hover:translate-x-1 transition-transform"
-                                ></i>
+                                <svg
+                                    class="ico w-4 h-4 group-hover:translate-x-1 transition-transform"
+                                    width="24"
+                                    height="24"
+                                    aria-hidden="true"
+                                >
+                                    <use href="#i-external-link"></use>
+                                </svg>
                             </a>
                         </div>
 
@@ -1770,7 +2034,9 @@
                                         data-zoom
                                         class="absolute bottom-3 left-3 z-10 flex items-center gap-2 px-3 py-2 rounded-full bg-black/65 text-white text-xs font-semibold zoom-btn"
                                     >
-                                        <i data-lucide="maximize-2" class="w-4 h-4"></i>Открыть
+                                        <svg class="ico w-4 h-4" width="24" height="24" aria-hidden="true">
+                                            <use href="#i-maximize-2"></use></svg
+                                        >Открыть
                                     </button>
                                     <div
                                         class="win-bar h-8 bg-black/20 flex items-center px-4 gap-2 border-b border-white/5"
@@ -1820,7 +2086,9 @@
                             </div>
 
                             <figure class="rev">
-                                <i data-lucide="quote" class="rev-mark"></i>
+                                <svg class="ico rev-mark" width="24" height="24" aria-hidden="true">
+                                    <use href="#i-quote"></use>
+                                </svg>
                                 <blockquote class="rev-text">
                                     <p>
                                         Меня действительно услышали: внимательно отнеслись ко всем моим пожеланиям,
@@ -1842,10 +2110,14 @@
                                         aria-haspopup="dialog"
                                     >
                                         Читать весь отзыв
-                                        <i
-                                            data-lucide="arrow-right"
-                                            class="w-4 h-4 group-hover:translate-x-1 transition-transform"
-                                        ></i>
+                                        <svg
+                                            class="ico w-4 h-4 group-hover:translate-x-1 transition-transform"
+                                            width="24"
+                                            height="24"
+                                            aria-hidden="true"
+                                        >
+                                            <use href="#i-arrow-right"></use>
+                                        </svg>
                                     </button>
                                 </div>
                             </figure>
@@ -1859,7 +2131,11 @@
             <div class="rv-panel" tabindex="-1">
                 <button type="button" class="rv-x" data-rv-close aria-label="Закрыть">×</button>
                 <div class="rv-top">
-                    <span class="rv-tag"><i data-lucide="quote" class="w-4 h-4"></i>Отзыв заказчика</span>
+                    <span class="rv-tag"
+                        ><svg class="ico w-4 h-4" width="24" height="24" aria-hidden="true">
+                            <use href="#i-quote"></use></svg
+                        >Отзыв заказчика</span
+                    >
                     <time class="rv-date" datetime="2026-11-23">23.11.2026</time>
                 </div>
                 <div class="rv-body">
@@ -1905,7 +2181,9 @@
                         <div
                             class="w-12 h-12 rounded-full bg-brand-blue/15 flex items-center justify-center flex-shrink-0"
                         >
-                            <i data-lucide="file-check" class="w-6 h-6 text-brand-blue"></i>
+                            <svg class="ico w-6 h-6 text-brand-blue" width="24" height="24" aria-hidden="true">
+                                <use href="#i-file-check"></use>
+                            </svg>
                         </div>
                         <div>
                             <h3 class="text-lg font-bold mb-1">Работаем по договору</h3>
@@ -1918,7 +2196,9 @@
                         <div
                             class="w-12 h-12 rounded-full bg-brand-blue/15 flex items-center justify-center flex-shrink-0"
                         >
-                            <i data-lucide="eye" class="w-6 h-6 text-brand-blue"></i>
+                            <svg class="ico w-6 h-6 text-brand-blue" width="24" height="24" aria-hidden="true">
+                                <use href="#i-eye"></use>
+                            </svg>
                         </div>
                         <div>
                             <h3 class="text-lg font-bold mb-1">Показываем прогресс</h3>
@@ -1931,7 +2211,9 @@
                         <div
                             class="w-12 h-12 rounded-full bg-brand-blue/15 flex items-center justify-center flex-shrink-0"
                         >
-                            <i data-lucide="handshake" class="w-6 h-6 text-brand-blue"></i>
+                            <svg class="ico w-6 h-6 text-brand-blue" width="24" height="24" aria-hidden="true">
+                                <use href="#i-handshake"></use>
+                            </svg>
                         </div>
                         <div>
                             <h3 class="text-lg font-bold mb-1">Остаёмся на связи</h3>
@@ -1944,7 +2226,9 @@
                         <div
                             class="w-12 h-12 rounded-full bg-brand-blue/15 flex items-center justify-center flex-shrink-0"
                         >
-                            <i data-lucide="lightbulb" class="w-6 h-6 text-brand-blue"></i>
+                            <svg class="ico w-6 h-6 text-brand-blue" width="24" height="24" aria-hidden="true">
+                                <use href="#i-lightbulb"></use>
+                            </svg>
                         </div>
                         <div>
                             <h3 class="text-lg font-bold mb-1">Помогаем с ТЗ</h3>
@@ -1968,7 +2252,9 @@
                         <div
                             class="w-20 h-20 mx-auto mb-4 rounded-[1rem] bg-gradient-to-br from-brand-blue to-brand-bluedeep flex items-center justify-center"
                         >
-                            <i data-lucide="briefcase" class="w-9 h-9 text-white"></i>
+                            <svg class="ico w-9 h-9 text-white" width="24" height="24" aria-hidden="true">
+                                <use href="#i-briefcase"></use>
+                            </svg>
                         </div>
                         <h4 class="font-bold mb-1">Дим</h4>
                         <p class="flex-grow text-slate-400 text-sm">
@@ -1988,7 +2274,9 @@
                         <div
                             class="w-20 h-20 mx-auto mb-4 rounded-[1rem] bg-gradient-to-br from-brand-blue to-brand-bluedeep flex items-center justify-center"
                         >
-                            <i data-lucide="pen-tool" class="w-9 h-9 text-white"></i>
+                            <svg class="ico w-9 h-9 text-white" width="24" height="24" aria-hidden="true">
+                                <use href="#i-pen-tool"></use>
+                            </svg>
                         </div>
                         <h4 class="font-bold mb-1">Степан</h4>
                         <p class="flex-grow text-slate-400 text-sm">
@@ -2008,7 +2296,9 @@
                         <div
                             class="w-20 h-20 mx-auto mb-4 rounded-[1rem] bg-gradient-to-br from-brand-blue to-brand-bluedeep flex items-center justify-center"
                         >
-                            <i data-lucide="code" class="w-9 h-9 text-white"></i>
+                            <svg class="ico w-9 h-9 text-white" width="24" height="24" aria-hidden="true">
+                                <use href="#i-code"></use>
+                            </svg>
                         </div>
                         <h4 class="font-bold mb-1">Данис</h4>
                         <p class="flex-grow text-slate-400 text-sm">
@@ -2233,7 +2523,9 @@
                     <div
                         class="w-16 h-16 mx-auto mb-6 rounded-[1rem] bg-gradient-to-br from-brand-blue to-brand-bluedeep flex items-center justify-center"
                     >
-                        <i data-lucide="message-square" class="w-8 h-8 text-white"></i>
+                        <svg class="ico w-8 h-8 text-white" width="24" height="24" aria-hidden="true">
+                            <use href="#i-message-square"></use>
+                        </svg>
                     </div>
                     <h2 class="text-3xl md:text-4xl font-bold mb-4">Готовы обсудить ваш проект?</h2>
                     <p class="text-slate-400 mb-8 max-w-xl mx-auto">
@@ -2265,7 +2557,9 @@
                         <div class="flex-1 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
                     </div>
                     <div class="flex items-center justify-center gap-3 text-slate-400">
-                        <i data-lucide="phone" class="w-5 h-5"></i>
+                        <svg class="ico w-5 h-5" width="24" height="24" aria-hidden="true">
+                            <use href="#i-phone"></use>
+                        </svg>
                         <a
                             href="tel:+79962917549"
                             class="text-xl md:text-2xl font-semibold tracking-wide hover:text-white transition-colors"
@@ -2361,7 +2655,9 @@
                 >
                     <p>© 2026 Titan</p>
                     <div class="flex items-center gap-2">
-                        <i data-lucide="shield-check" class="w-4 h-4 text-slate-600 flex-shrink-0"></i>
+                        <svg class="ico w-4 h-4 text-slate-600 flex-shrink-0" width="24" height="24" aria-hidden="true">
+                            <use href="#i-shield-check"></use>
+                        </svg>
                         <p>Работаем официально по договору (самозанятый). ИНН: 024004144726</p>
                     </div>
                 </div>
@@ -2378,7 +2674,6 @@
                     }
                 }),
             );
-            lucide.createIcons();
 
             const revealObserver = new IntersectionObserver(
                 (entries) => {
