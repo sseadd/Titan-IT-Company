@@ -1213,10 +1213,31 @@
             ><span>В демо-витрину</span></a
         >
         <script>
-            if (self !== top) {
+            (function () {
                 var b = document.querySelector('.ts-back');
-                if (b) b.remove();
-            }
+                if (!b) return;
+                if (self !== top) {
+                    b.remove();
+                    return;
+                }
+                try {
+                    var from = new URL(document.referrer),
+                        saved = JSON.parse(sessionStorage.getItem('titan-demo-state') || 'null');
+                    if (
+                        saved &&
+                        from.origin === location.origin &&
+                        /^\/demo\/(index\.html)?$/.test(from.pathname) &&
+                        saved.u.indexOf(location.origin + '/demo/') === 0
+                    ) {
+                        b.href = saved.u;
+                        b.addEventListener('click', function () {
+                            try {
+                                sessionStorage.setItem('titan-demo-back', '1');
+                            } catch (_) {}
+                        });
+                    }
+                } catch (_) {}
+            })();
         </script>
     </body>
 </html>

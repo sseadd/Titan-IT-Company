@@ -1615,24 +1615,48 @@
             (function () {
                 var l = document.getElementById('dm-list'),
                     h = location.hash.slice(1),
-                    a = h && document.getElementById(h);
-                if (a && a.parentNode === l) {
+                    a = h && document.getElementById(h),
+                    saved = null,
+                    back = false;
+                try {
+                    saved = JSON.parse(sessionStorage.getItem('titan-demo-state') || 'null');
+                    var nav = performance.getEntriesByType('navigation')[0];
+                    back =
+                        !!saved &&
+                        saved.u === location.href &&
+                        ((nav && nav.type === 'back_forward') || sessionStorage.getItem('titan-demo-back') === '1');
+                    sessionStorage.removeItem('titan-demo-back');
+                } catch (_) {}
+                var moved = a && a.parentNode === l;
+                if (moved) {
                     l.insertBefore(a, l.firstChild);
                     a.removeAttribute('id');
+                }
+                if (moved || back) {
                     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+                    var target = back ? saved.y : 0;
                     var up = function () {
-                        scrollTo(0, 0);
+                        scrollTo({ top: target, left: 0, behavior: 'instant' });
                     };
                     up();
                     addEventListener('load', function () {
                         up();
                         setTimeout(up, 60);
                         setTimeout(up, 400);
-                        setTimeout(function () {
-                            a.id = h;
-                        }, 600);
+                        if (moved)
+                            setTimeout(function () {
+                                a.id = h;
+                            }, 600);
                     });
                 }
+                addEventListener('pagehide', function () {
+                    try {
+                        sessionStorage.setItem(
+                            'titan-demo-state',
+                            JSON.stringify({ u: location.href, y: Math.round(scrollY) }),
+                        );
+                    } catch (_) {}
+                });
                 [].forEach.call(l.children, function (c, i) {
                     c.querySelector('.dm-num').textContent = '0' + (i + 1);
                 });
